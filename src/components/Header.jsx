@@ -14,32 +14,28 @@ const Header = () => {
             <ul className="flex space-x-6">
               <li>
                 <Link
-                  to="/"
-                  className="text-white hover:text-sky-200 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-sky-300 rounded"
+                  to="/"className="text-white hover:text-sky-200 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-sky-300 rounded"
                 >
                   Home
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/about"
-                  className="text-white hover:text-sky-200 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-sky-300 rounded"
+                  to="/about"className="text-white hover:text-sky-200 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-sky-300 rounded"
                 >
                   About
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/service"
-                  className="text-white hover:text-sky-200 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-sky-300 rounded"
+                  to="/service"className="text-white hover:text-sky-200 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-sky-300 rounded"
                 >
                   Service
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/contact"
-                  className="text-white hover:text-sky-200 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-sky-300 rounded"
+                  to="/contact"className="text-white hover:text-sky-200 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-sky-300 rounded"
                 >
                   Contact
                 </Link>
